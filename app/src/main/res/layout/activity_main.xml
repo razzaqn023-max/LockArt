@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="28dp"
+        android:paddingBottom="48dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/dm_serif_display"
+            android:text="@string/app_name"
+            android:textColor="@color/accent"
+            android:textSize="44sp" />
+
+        <TextView
+            android:id="@+id/status"
+            style="@style/Body"
+            android:textColor="@android:color/white" />
+
+        <TextView style="@style/StepTitle" android:text="@string/step_access" />
+        <TextView style="@style/Body" android:text="@string/step_access_body" />
+        <Button
+            android:id="@+id/access_button"
+            style="@style/Action"
+            android:text="@string/access_grant" />
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="14dp"
+            android:text="@string/restricted_hint" />
+        <Button
+            android:id="@+id/app_info_button"
+            style="@style/Action.Quiet"
+            android:text="@string/app_info" />
+
+        <TextView style="@style/StepTitle" android:text="@string/step_wallpaper" />
+        <TextView style="@style/Body" android:text="@string/step_wallpaper_body" />
+        <app.lockart.WallpaperPreviewView
+            android:id="@+id/preview"
+            android:layout_width="190dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_preview"
+            android:importantForAccessibility="no" />
+        <TextView
+            android:id="@+id/size_label"
+            style="@style/Body"
+            android:layout_marginTop="20dp"
+            android:labelFor="@+id/size_slider"
+            android:text="@string/cover_size" />
+        <SeekBar
+            android:id="@+id/size_slider"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+        <TextView
+            android:id="@+id/position_label"
+            style="@style/Body"
+            android:labelFor="@+id/position_slider"
+            android:text="@string/cover_position" />
+        <SeekBar
+            android:id="@+id/position_slider"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+        <Button
+            android:id="@+id/wallpaper_button"
+            style="@style/Action"
+            android:text="@string/wallpaper_button" />
+        <Button
+            android:id="@+id/idle_button"
+            style="@style/Action.Quiet"
+            android:text="@string/idle_button" />
+        <Switch
+            android:id="@+id/match_colours"
+            style="@style/Toggle"
+            android:text="@string/match_colours" />
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="0dp"
+            android:text="@string/match_colours_body" />
+
+        <TextView style="@style/StepTitle" android:text="@string/step_player" />
+        <TextView style="@style/Body" android:text="@string/step_player_body" />
+        <Switch
+            android:id="@+id/full_player"
+            style="@style/Toggle"
+            android:text="@string/full_player_switch" />
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="0dp"
+            android:text="@string/overlay_hint" />
+        <Button
+            android:id="@+id/preview_button"
+            style="@style/Action.Quiet"
+            android:text="@string/preview_button" />
+    </LinearLayout>
+</ScrollView>

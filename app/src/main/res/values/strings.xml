@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockArt</string>
+    <string name="wallpaper_name">LockArt album cover</string>
+    <string name="wallpaper_description">Shows the Spotify album cover on your lock screen.</string>
+
+    <string name="step_access">1. Connect to Spotify</string>
+    <string name="step_access_body">Android calls this \"notification access\". LockArt uses it to see the current song and count your notifications. It does not read their text, and it has no internet permission.</string>
+    <string name="access_grant">Allow notification access</string>
+    <string name="access_manage">Manage notification access</string>
+    <string name="restricted_hint">If Android says \"Restricted setting\", open App info, tap the three dots at the top right, choose \"Allow restricted settings\", then try again.</string>
+    <string name="app_info">Open App info</string>
+    <string name="status_no_access">Not connected yet</string>
+    <string name="status_waiting">Connected. Play something in Spotify.</string>
+    <string name="status_track">Now playing: %1$s, %2$s</string>
+
+    <string name="step_wallpaper">2. Cover on the lock screen</string>
+    <string name="step_wallpaper_body">Puts the album cover on the Pixel\'s own lock screen. The clock, fingerprint and media controls stay as Google made them. Choose \"Lock screen\" when asked.</string>
+    <string name="wallpaper_button">Set lock screen wallpaper</string>
+    <string name="cover_size">Cover size</string>
+    <string name="cover_position">Cover height on screen</string>
+    <string name="idle_button">Choose photo for when music is off</string>
+    <string name="idle_saved">Photo saved</string>
+    <string name="idle_failed">That photo could not be opened. Try another one.</string>
+    <string name="match_colours">Clock colour follows the album</string>
+    <string name="match_colours_body">This can also change your phone\'s accent colours with each album.</string>
+    <string name="preview_media_label">Pixel media controls</string>
+
+    <string name="step_player">3. Full player over the lock screen</string>
+    <string name="step_player_body">Opens the complete iPhone-style player when you wake the phone while Spotify plays. Swipe up to unlock, or swipe down for the normal lock screen.</string>
+    <string name="full_player_switch">Open full player automatically</string>
+    <string name="overlay_hint">Needs \"Display over other apps\", which lets it open on its own.</string>
+    <string name="preview_button">Preview full player</string>
+    <string name="cannot_open">Your phone could not open that screen.</string>
+
+    <string name="nothing_playing">Nothing playing</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="previous">Previous song</string>
+    <string name="next">Next song</string>
+    <string name="seek">Song position</string>
+    <string name="cover_label">Album cover. Opens Spotify.</string>
+    <string name="headphones">Playing on headphones</string>
+    <string name="torch">Flashlight</string>
+    <string name="camera">Camera</string>
+    <plurals name="notifications">
+        <item quantity="one">%d Notification</item>
+        <item quantity="other">%d Notifications</item>
+    </plurals>
+</resources>
